@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <title>Signup</title>
+</head>
+<body>
+
+    <h1>Patient Registration Form</h1>
+
+    <form>
+        <table>
+            <tr>
+                <td><label for="PatientName">Patient Name:</label></td>
+                <td>
+                    <input type="text" id="PatientName" name="PatientName"
+                           placeholder="Enter Your Name" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="PatientAge">Patient Age:</label></td>
+                <td>
+                    <input type="number" id="PatientAge" name="PatientAge" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="PatientEmail">Patient Email:</label></td>
+                <td>
+                    <input type="email" id="PatientEmail" name="PatientEmail" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Patient Gender:</td>
+                <td>
+                    <input type="radio" id="PatientMale" name="Gender" value="Male">
+                    <label for="PatientMale">Male</label>
+                </td>
+                <td>
+                    <input type="radio" id="PatientFemale" name="Gender" value="Female">
+                    <label for="PatientFemale">Female</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="PatientFile">Patient Prescription:</label></td>
+                <td>
+                    <input type="file" id="PatientFile" name="PatientFile">
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="DOB">Patient DOB:</label></td>
+                <td>
+                    <input type="date" id="DOB" name="DOB">
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="Address">Patient Address:</label></td>
+                <td>
+                    <textarea id="Address" name="Address" rows="5" cols="20" Style= "resize:none"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <input type="submit" id="submit" name="submit" value="Signup">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>

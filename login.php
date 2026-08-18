@@ -1,4 +1,7 @@
 <?php
+include "../LabTaskFinal/Loginvalidation.php";
+?>
+<?php
 $name = "";
 $email = "";
 $website = "";
@@ -129,7 +132,23 @@ if($_SERVER["REQUEST_METHOD"] == "POST")
         <font color="red">*</font>
         <br><br>
 
-        <input type="submit" id="submit" value="Submit">
+        
+        
+        <table>
+            
+
+            <tr>
+                <td colspan="2">
+                    <input type="checkbox" id="remember" name="remember" value="1" <?php echo $remember ? 'checked' : ''; ?>>
+                    <label for="remember"> Remember Me</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <input type="submit" id="submit" value="LogIn">
+                    <input type="reset" id="reset">
+                </td>
 
     </form>
 
